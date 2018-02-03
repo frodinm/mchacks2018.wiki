@@ -1,4 +1,4 @@
-1.Logo
+1.Logo;
 2.Symbol ex:btc
 3.Name
 4. Price in usd
